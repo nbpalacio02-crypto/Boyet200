@@ -1,0 +1,6 @@
+{
+  "name": "EZBill",
+  "description": "A real-time utilities billing and communication platform for clients and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
